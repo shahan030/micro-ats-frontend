@@ -1,0 +1,10 @@
+.status-container {
+  padding: 32px;
+  background-color: #f9fafb;
+  min-height: 100vh;
+}
+
+.status-table {
+  border-radius: 12px !important;
+  overflow: hidden;
+}

@@ -1,0 +1,17 @@
+.sidebar-logo {
+  padding: 8px 0;
+}
+
+.sidebar-item {
+  margin: 4px 8px;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.sidebar-item:hover {
+  background-color: rgba(144, 151, 249, 0.1);
+}
+
+.sidebar-item.active {
+  background-color: rgba(144, 202, 249, 0.18);
+}
